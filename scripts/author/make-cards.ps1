@@ -125,7 +125,8 @@ if ($All) {
     New-Card $p.slug $p.title | Out-Null
     $n++
   }
-  Write-Output "카드 $n 장 생성 · 전체 $($items.Count) 편"
+  # 요약은 영문으로 낸다. node 가 pwsh 출력을 CP949 로 읽어 한글이 깨져 로그에 남는다.
+  Write-Output "$n new / $($items.Count) total"
 } elseif ($Slug -and $Title) {
   $out = New-Card $Slug $Title
   Write-Output "생성: $out"

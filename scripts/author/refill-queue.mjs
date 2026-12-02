@@ -316,6 +316,26 @@ const TODAY = new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
 
 const node = (args) => execFileSync(process.execPath, args, { cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
 
+/* 2026-12-01 글마다 다른 카드 썸네일을 만든다.
+ *
+ * 렌더러는 images/cards/<slug>.jpg 가 있으면 그걸 og:image 로 쓰고,
+ * 없으면 og-image.jpg 로 돌아간다. 여기서 안 만들면 새 글만 옛 그림이 된다.
+ *
+ * pwsh 로 부른다 — 구버전 powershell(5.1)은 이 스크립트를 CP949 로 읽어
+ * 한글이 깨지고 파싱부터 실패한다.
+ * 실패해도 넘어간다. ;;그림 한 장 때문에 글이 안 나가면 안 된다.;; */
+const makeCards = () => {
+  try {
+    const out = execFileSync('pwsh', [
+      '-NoProfile', '-ExecutionPolicy', 'Bypass',
+      '-File', path.join(HERE, 'make-cards.ps1'), '-All',
+    ], { cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
+    log(`  카드: ${String(out).trim()}`);
+  } catch (e) {
+    log(`  !! 카드 생성 실패(건너뜀) — ${String(e.message).slice(0, 120)}`);
+  }
+};
+
 /* ---------- 본체 ---------- */
 const argv = process.argv.slice(2);
 const CHECK = argv.includes('--check');
@@ -544,6 +564,7 @@ for (let i = 0; i < pool.length; i += PER_DAY) {
 
     // 렌더링 → 주소 정규화 → 점검
     try {
+      makeCards();
       node([path.join(HERE, 'render-article.mjs'), '--all']);
       node([path.join(HERE, 'normalize-urls.mjs')]);
       node([path.join(HERE, 'verify.mjs')]);
