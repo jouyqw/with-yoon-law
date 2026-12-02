@@ -144,6 +144,15 @@ export function renderArticle(draft) {
   // Cloudflare Pages 가 /blog/x.html 을 /blog/x 로 308 리디렉션한다.
   // canonical·og:url·구조화 데이터에는 리디렉션되지 않는 최종 주소만 쓴다.
   const url = `${SITE}/blog/${draft.slug}`;
+  /* 2026-12-01 글마다 다른 카드 이미지를 쓴다.
+   * 그 전에는 229편이 전부 og-image.jpg 하나를 가리켜, 공유하거나
+   * 검색결과에 뜰 때 글이 다 똑같아 보였다.
+   * 카드는 scripts/author/make-cards.ps1 이 미리 만들어 둔다.
+   * 아직 없으면 예전 그림으로 돌아간다 — 그림 하나 때문에 렌더가 멈추면 안 된다. */
+  const cardPath = path.join(ROOT, 'images', 'cards', `${draft.slug}.jpg`);
+  const ogImage = existsSync(cardPath)
+    ? `${SITE}/images/cards/${draft.slug}.jpg`
+    : `${SITE}/og-image.jpg`;
   const keywords = (draft.keywords || []).concat('법률사무소위드윤').join(',');
   const sections = draft.sections || [];
   const faqs = draft.faqs || [];
@@ -171,6 +180,8 @@ export function renderArticle(draft) {
     '@type': 'Article',
     headline: draft.title,
     description: draft.description,
+    // 글마다 다른 카드. 이게 없으면 검색결과에서 글이 전부 같은 그림으로 뜬다.
+    image: [ogImage],
     author: {
       '@type': 'Person',
       name: '윤성호',
@@ -278,14 +289,14 @@ export function renderArticle(draft) {
 <meta property="og:locale" content="ko_KR">
 <meta property="og:site_name" content="법률사무소 위드윤">
 <meta property="article:published_time" content="${draft.date}">
-<meta property="og:image" content="${SITE}/og-image.jpg">
+<meta property="og:image" content="${ogImage}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="법률사무소 위드윤 윤성호 변호사">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(draft.title)}">
 <meta name="twitter:description" content="${esc(draft.description)}">
-<meta name="twitter:image" content="${SITE}/og-image.jpg">
+<meta name="twitter:image" content="${ogImage}">
 <meta name="geo.region" content="KR-11">
 <meta name="geo.placename" content="서울특별시 서초구 서초동">
 <meta name="geo.position" content="37.4917;127.0079">
