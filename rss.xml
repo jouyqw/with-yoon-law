@@ -5,8 +5,24 @@
     <link>https://with-yoon-law.com/board?type=law</link>
     <description>법률사무소 위드윤의 형사·성범죄 법률칼럼과 성공사례입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Wed, 02 Dec 2026 05:58:06 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:54:45 GMT</lastBuildDate>
     <atom:link href="https://with-yoon-law.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>법원사건조회, 사건번호로 확인되는 것과 끝내 보이지 않는 것</title>
+      <link>https://with-yoon-law.com/blog/court-case-lookup-how</link>
+      <guid isPermaLink="true">https://with-yoon-law.com/blog/court-case-lookup-how</guid>
+      <description>법원 사건조회로 내 사건의 진행 상황을 확인하는 방법과 사건번호 읽는 법, 조회 화면에 나오지 않는 정보를 어떻게 확인하는지 순서대로 정리했습니다.</description>
+      <category>법률칼럼</category>
+      <pubDate>Tue, 01 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>층간소음신고, 접수한 뒤에 열리는 창구는 순서가 정해져 있습니다</title>
+      <link>https://with-yoon-law.com/blog/noise-complaint-legal-steps</link>
+      <guid isPermaLink="true">https://with-yoon-law.com/blog/noise-complaint-legal-steps</guid>
+      <description>층간소음 신고를 넣은 뒤 관리사무소와 상담기관, 분쟁조정, 민사 청구와 형사 문제까지 어느 순서로 움직이는지와 그 전에 남겨야 할 기록을 정리했습니다.</description>
+      <category>법률칼럼</category>
+      <pubDate>Tue, 01 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>과태료와 벌금, 전과가 남는 쪽은 하나뿐입니다</title>
       <link>https://with-yoon-law.com/blog/fine-vs-penalty-difference</link>
@@ -390,22 +406,6 @@
       <description>혈중알코올농도 세 개의 경계선에서 형량과 면허 처분이 어떻게 달라지는지, 경계 수치일 때 무엇을 확인해야 하는지 구간별로 나누어 정리했습니다.</description>
       <category>법률칼럼</category>
       <pubDate>Tue, 20 Oct 2026 15:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>12대중과실 — 항목마다 다투는 지점이 다릅니다</title>
-      <link>https://with-yoon-law.com/blog/traffic-twelve-major-faults</link>
-      <guid isPermaLink="true">https://with-yoon-law.com/blog/traffic-twelve-major-faults</guid>
-      <description>보험 접수로 끝나지 않는 교통사고의 구조를 정리했습니다. 12대 중과실 열두 항목과 항목별로 실제 다투어지는 지점, 형사합의가 하는 일까지 순서대로 설명합니다.</description>
-      <category>법률칼럼</category>
-      <pubDate>Tue, 20 Oct 2026 15:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>사실적시명예훼손 — 거짓이 아닌데도 처벌되는 자리</title>
-      <link>https://with-yoon-law.com/blog/defamation-true-statement</link>
-      <guid isPermaLink="true">https://with-yoon-law.com/blog/defamation-true-statement</guid>
-      <description>거짓말을 하지 않았는데 명예훼손으로 고소되는 이유를 성립요건부터 정리했습니다. 공연성과 특정성, 공공의 이익이라는 면책 사유까지 순서대로 짚습니다.</description>
-      <category>법률칼럼</category>
-      <pubDate>Mon, 19 Oct 2026 15:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
