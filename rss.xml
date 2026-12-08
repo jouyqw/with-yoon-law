@@ -5,8 +5,24 @@
     <link>https://with-yoon-law.com/board?type=law</link>
     <description>법률사무소 위드윤의 형사·성범죄 법률칼럼과 성공사례입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sun, 06 Dec 2026 23:43:12 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:00:31 GMT</lastBuildDate>
     <atom:link href="https://with-yoon-law.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>안산변호사, 조사에 누가 들어오는지부터 확인하십시오</title>
+      <link>https://with-yoon-law.com/blog/ansan-lawyer-guide</link>
+      <guid isPermaLink="true">https://with-yoon-law.com/blog/ansan-lawyer-guide</guid>
+      <description>안산 사건을 맡기기 전에 확인할 것을 정리했습니다. 조사에 실제로 들어오는 사람이 누구인지, 수임 범위가 어느 단계까지인지, 안산지원 사건의 일정은 어떻게 잡히는지 순서대로 짚었습니다.</description>
+      <category>법률칼럼</category>
+      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>부천변호사, 경기도 사건인데 재판은 인천 쪽에서 열립니다</title>
+      <link>https://with-yoon-law.com/blog/bucheon-lawyer-guide</link>
+      <guid isPermaLink="true">https://with-yoon-law.com/blog/bucheon-lawyer-guide</guid>
+      <description>부천 사건은 인천지방법원 부천지원과 인천지방검찰청 부천지청으로 이어집니다. 관할이 어떻게 나뉘는지, 상담에서 무엇을 어느 순서로 확인하는지, 출석 일정은 어디를 기준으로 잡히는지 정리했습니다.</description>
+      <category>법률칼럼</category>
+      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>안양변호사, 안양지원 사건은 접수부터 선고까지 이 순서로 움직입니다</title>
       <link>https://with-yoon-law.com/blog/anyang-lawyer-court-guide</link>
@@ -390,22 +406,6 @@
       <description>같은 성추행 혐의인데 벌금으로 끝나는 사건과 실형으로 가는 사건이 갈립니다. 죄명, 행위 태양, 피해자와의 관계, 합의, 보안처분까지 수위를 정하는 요소를 정리했습니다.</description>
       <category>법률칼럼</category>
       <pubDate>Tue, 27 Oct 2026 15:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>지급명령신청, 청구취지와 송달 두 곳에서 갈립니다</title>
-      <link>https://with-yoon-law.com/blog/payment-order-application</link>
-      <guid isPermaLink="true">https://with-yoon-law.com/blog/payment-order-application</guid>
-      <description>재판 없이 집행권원을 받는 지급명령신청 절차를 정리했습니다. 신청서의 청구취지 작성, 인지대와 송달료, 송달이 되지 않을 때의 선택, 이의가 들어온 뒤의 전환까지 순서대로 짚습니다.</description>
-      <category>법률칼럼</category>
-      <pubDate>Mon, 26 Oct 2026 15:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>스토킹처벌법, 한 번의 행위와 범죄 사이에는 거리가 있습니다</title>
-      <link>https://with-yoon-law.com/blog/stalking-punishment-act</link>
-      <guid isPermaLink="true">https://with-yoon-law.com/blog/stalking-punishment-act</guid>
-      <description>스토킹처벌법이 어떤 행위를 스토킹으로 보고 어디서부터 범죄로 평가하는지 정리했습니다. 성립 요건과 지속성 판단, 응급조치부터 잠정조치까지의 처분, 처벌 수준과 다툴 지점을 순서대로 짚습니다.</description>
-      <category>법률칼럼</category>
-      <pubDate>Mon, 26 Oct 2026 15:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
