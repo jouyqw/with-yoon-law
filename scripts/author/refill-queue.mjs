@@ -140,6 +140,26 @@ const TOPICS = [
   { slug: 'yangcheon-gu-lawyer-guide', topic: '양천구 사건의 관할과 상담 (양천구변호사 340회)', category: '형사', hub: 'criminal' },
   { slug: 'yongin-lawyer-guide', topic: '용인 사건의 관할 법원 확인 (용인변호사 320회)', category: '형사', hub: 'criminal' },
   { slug: 'hanam-lawyer-guide', topic: '하남 사건을 맡기기 전에 (하남변호사 250회)', category: '형사', hub: 'criminal' },
+  /* 2026-12-14 연말 음주단속 시즌. 발행 245편 중 음주운전은 4편뿐이었다.
+   * 위험운전치상 0 · 윤창호법 0 · 도주치상 0 으로 절차어가 비어 있다.
+   *   음주운전 36,380 · 음주운전벌금 16,150 · 교통사고합의금 8,570 ·
+   *   음주운전처벌 6,010 · 음주운전면허취소 4,920 · 비접촉교통사고 1,570 ·
+   *   교통사고처리특례법 1,550 · 윤창호법 1,270 · 음주측정거부 1,020 ·
+   *   음주운전초범 760 · 도주치상 650 · 음주운전삼진아웃 460
+   * 이 블록을 앞에 둬 연말에 먼저 나가게 한다. */
+  { slug: 'dui-fine-standard-amount', topic: '음주운전 벌금이 정해지는 기준 (음주운전벌금 16,150회)', category: '음주·교통', hub: 'dui' },
+  { slug: 'dui-year-end-checkpoint', topic: '연말 단속에 걸린 그날 밤 (음주운전 36,380회)', category: '음주·교통', hub: 'dui' },
+  { slug: 'dui-license-revocation-relief', topic: '면허취소 구제와 형사처벌은 따로 간다 (음주운전면허취소 4,920회)', category: '음주·교통', hub: 'dui' },
+  { slug: 'dui-measurement-refusal-weight', topic: '음주측정거부가 더 무거워지는 자리 (음주측정거부 1,020회)', category: '음주·교통', hub: 'dui' },
+  { slug: 'dui-first-offense-leniency', topic: '음주운전 초범이 선처받는 사정 (음주운전초범 760회)', category: '음주·교통', hub: 'dui' },
+  { slug: 'dui-three-strikes-record', topic: '삼진아웃, 전력은 몇 년까지 따라오나 (음주운전삼진아웃 460회)', category: '음주·교통', hub: 'dui' },
+  { slug: 'yunchangho-act-current', topic: '윤창호법이 지금 적용되는 기준 (윤창호법 1,270회)', category: '음주·교통', hub: 'dui' },
+  { slug: 'dangerous-driving-injury-line', topic: '위험운전치상과 교통사고가 갈리는 지점 (위험운전치상 470회)', category: '음주·교통', hub: 'dui' },
+  { slug: 'traffic-special-act-twelve', topic: '12대 중과실이면 보험으로 안 끝난다 (교통사고처리특례법 1,550회)', category: '음주·교통', hub: 'dui' },
+  { slug: 'non-contact-traffic-accident', topic: '닿지 않았는데 책임이 생기는 사고 (비접촉교통사고 1,570회)', category: '음주·교통', hub: 'dui' },
+  { slug: 'hit-and-run-injury-scope', topic: '도주치상, 몰랐다는 말이 안 통하는 경우 (도주치상 650회)', category: '음주·교통', hub: 'dui' },
+  { slug: 'dui-accident-injury-process', topic: '음주운전으로 사람이 다쳤을 때 (음주운전사고 1,580회)', category: '음주·교통', hub: 'dui' },
+
   /* 2026-12-14 배정표가 1개 남고 큐가 0편이 됐다. 발행 245편을 훑어 보니
    * 아래가 통째로 비어 있었다. 사무소가 실제로 맡는 범위 안에서만 골랐다.
    *   퇴직금지급기준 32,520 · 산재보험 27,100 · 산재처리방법 8,630 ·
