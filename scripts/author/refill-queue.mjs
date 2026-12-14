@@ -140,6 +140,29 @@ const TOPICS = [
   { slug: 'yangcheon-gu-lawyer-guide', topic: '양천구 사건의 관할과 상담 (양천구변호사 340회)', category: '형사', hub: 'criminal' },
   { slug: 'yongin-lawyer-guide', topic: '용인 사건의 관할 법원 확인 (용인변호사 320회)', category: '형사', hub: 'criminal' },
   { slug: 'hanam-lawyer-guide', topic: '하남 사건을 맡기기 전에 (하남변호사 250회)', category: '형사', hub: 'criminal' },
+  /* 2026-12-14 배정표가 1개 남고 큐가 0편이 됐다. 발행 245편을 훑어 보니
+   * 아래가 통째로 비어 있었다. 사무소가 실제로 맡는 범위 안에서만 골랐다.
+   *   퇴직금지급기준 32,520 · 산재보험 27,100 · 산재처리방법 8,630 ·
+   *   산재휴업급여 7,520 · 사실적시명예훼손 7,700 · 명예훼손 7,160 ·
+   *   임금체불 6,700 · 상속포기 5,060 · 모욕죄 4,400 · 한정승인 4,330 ·
+   *   유류분청구소송 3,430 · 부당해고기준 3,070
+   *
+   * 퇴직금계산기 260,200 처럼 큰 말은 계산기를 찾는 수요라 상담으로 안 간다.
+   * 지급 기준과 다툼이 생기는 자리를 쓴다. */
+  { slug: 'severance-pay-standard', topic: '퇴직금은 언제부터 얼마나 (퇴직금지급기준 32,520회)', category: '민사', hub: null },
+  { slug: 'industrial-accident-process', topic: '산재 신청은 어떤 순서로 가나 (산재처리방법 8,630회)', category: '민사', hub: null },
+  { slug: 'industrial-accident-leave-pay', topic: '일 못 하는 동안 받는 돈 (산재휴업급여 7,520회)', category: '민사', hub: null },
+  { slug: 'wage-arrears-complaint-steps', topic: '임금체불 진정과 그 뒤 (임금체불 6,700회)', category: '민사', hub: null },
+  { slug: 'unfair-dismissal-standard', topic: '어디까지가 부당해고인가 (부당해고기준 3,070회)', category: '민사', hub: null },
+  { slug: 'truth-defamation-scope', topic: '사실을 말해도 명예훼손이 되는 선 (사실적시명예훼손 7,700회)', category: '형사', hub: 'criminal' },
+  { slug: 'insult-crime-requirements', topic: '모욕죄가 되는 말과 안 되는 말 (모욕죄성립요건 4,230회)', category: '형사', hub: 'criminal' },
+  { slug: 'defamation-online-post', topic: '인터넷 글이 명예훼손으로 가는 지점 (명예훼손 7,160회)', category: '형사', hub: 'criminal' },
+  { slug: 'inheritance-renounce-deadline', topic: '상속포기는 언제까지 (상속포기 5,060회)', category: '민사', hub: null },
+  { slug: 'qualified-acceptance-choice', topic: '한정승인과 상속포기 중 어느 쪽 (한정승인 4,330회)', category: '민사', hub: null },
+  { slug: 'forced-share-claim-suit', topic: '유류분을 돌려받으려면 (유류분청구소송 3,430회)', category: '민사', hub: null },
+  { slug: 'fraud-intent-standard', topic: '빌린 돈과 사기를 가르는 선 (사기 기준)', category: '형사', hub: 'criminal' },
+  { slug: 'drug-first-offense-path', topic: '마약 초범의 처분이 갈리는 자리', category: '형사', hub: 'criminal' },
+  { slug: 'lease-deposit-not-returned', topic: '보증금을 안 돌려줄 때 (임대차 분쟁)', category: '민사', hub: null },
 
   { slug: 'special-assault-weapon', topic: '특수폭행 — 위험한 물건 휴대', category: '형사', hub: 'criminal' },
   { slug: 'injury-charge-diagnosis', topic: '상해죄와 진단서의 무게', category: '형사', hub: 'criminal' },
