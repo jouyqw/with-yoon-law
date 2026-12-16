@@ -5,8 +5,24 @@
     <link>https://with-yoon-law.com/board?type=law</link>
     <description>법률사무소 위드윤의 형사·성범죄 법률칼럼과 성공사례입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Wed, 16 Dec 2026 08:13:55 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:30:38 GMT</lastBuildDate>
     <atom:link href="https://with-yoon-law.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>사실적시명예훼손, 처벌을 가르는 선은 공연성과 공익에 그어집니다</title>
+      <link>https://with-yoon-law.com/blog/truth-defamation-scope</link>
+      <guid isPermaLink="true">https://with-yoon-law.com/blog/truth-defamation-scope</guid>
+      <description>진실을 말했어도 명예훼손이 될 수 있습니다. 몇 명에게 말했는지, 누구를 가리켰는지, 공공의 이익을 위한 것이었는지에 따라 처벌 여부가 갈리는 기준을 상황별로 정리했습니다.</description>
+      <category>법률칼럼</category>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>부당해고기준, 정당한 이유는 사유·절차·양정 세 곳에서 따집니다</title>
+      <link>https://with-yoon-law.com/blog/unfair-dismissal-standard</link>
+      <guid isPermaLink="true">https://with-yoon-law.com/blog/unfair-dismissal-standard</guid>
+      <description>해고가 부당한지는 해고 사유, 서면통지 같은 절차, 잘못에 비해 처분이 무거운지 세 곳에서 갈립니다. 구제신청 3개월 기한과 5인 미만 사업장 문제까지 정리했습니다.</description>
+      <category>법률칼럼</category>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>산재휴업급여, 쉬는 날마다 나오는 돈은 어떻게 계산되고 언제 끊기는가</title>
       <link>https://with-yoon-law.com/blog/industrial-accident-leave-pay</link>
@@ -390,22 +406,6 @@
       <description>해외 서버를 쓰는 SNS 계정이 수사에서 특정되는 경로를 단계별로 정리했습니다. 계정 기록, 단말 분석, 결제·접속 흔적이 어디에서 이어지는지 확인하십시오.</description>
       <category>법률칼럼</category>
       <pubDate>Thu, 05 Nov 2026 15:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>미성년자성범죄, 자녀가 조사 대상이 됐다면 부모가 먼저 할 일</title>
-      <link>https://with-yoon-law.com/blog/teen-digital-sex-crime-parent</link>
-      <guid isPermaLink="true">https://with-yoon-law.com/blog/teen-digital-sex-crime-parent</guid>
-      <description>미성년 자녀가 성범죄 사건의 조사 대상이 됐을 때 나이에 따라 갈리는 절차와 부모가 할 수 있는 일, 학교 절차와의 관계를 순서대로 정리했습니다.</description>
-      <category>법률칼럼</category>
-      <pubDate>Thu, 05 Nov 2026 15:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>카메라등이용촬영죄, 조사에서 먼저 가려지는 것은 촬영 여부가 아닙니다</title>
-      <link>https://with-yoon-law.com/blog/camera-photo-crime-response</link>
-      <guid isPermaLink="true">https://with-yoon-law.com/blog/camera-photo-crime-response</guid>
-      <description>카메라등이용촬영죄 조사에서 수사기관이 실제로 확인하는 순서를 정리했습니다. 기기 제출 범위, 포렌식 결과가 나오기까지의 준비, 반포 여부로 달라지는 구간까지 짚었습니다.</description>
-      <category>법률칼럼</category>
-      <pubDate>Wed, 04 Nov 2026 15:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
