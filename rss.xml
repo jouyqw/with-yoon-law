@@ -5,8 +5,24 @@
     <link>https://with-yoon-law.com/board?type=law</link>
     <description>법률사무소 위드윤의 형사·성범죄 법률칼럼과 성공사례입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Thu, 17 Dec 2026 14:22:46 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 19:32:34 GMT</lastBuildDate>
     <atom:link href="https://with-yoon-law.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>음주운전벌금, 금액을 정하는 쪽이 실제로 펼쳐 보는 서류</title>
+      <link>https://with-yoon-law.com/blog/dui-fine-standard-amount</link>
+      <guid isPermaLink="true">https://with-yoon-law.com/blog/dui-fine-standard-amount</guid>
+      <description>음주운전 벌금 액수는 검사와 판사가 기록에 묶인 서류를 보고 정합니다. 수사기록에 무엇이 들어가고, 본인이 무엇을 더 넣을 수 있는지 단계별로 정리했습니다.</description>
+      <category>법률칼럼</category>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>음주운전 연말 단속에 걸린 그날 밤 — 귀가 전과 다음 날 아침에 할 일</title>
+      <link>https://with-yoon-law.com/blog/dui-year-end-checkpoint</link>
+      <guid isPermaLink="true">https://with-yoon-law.com/blog/dui-year-end-checkpoint</guid>
+      <description>연말 음주운전 단속에 걸린 직후 현장에서 확인할 것, 귀가 전에 챙길 서류, 다음 날 아침부터 사흘 동안 정리할 기록을 시간 순서대로 정리했습니다.</description>
+      <category>법률칼럼</category>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>사실적시명예훼손, 처벌을 가르는 선은 공연성과 공익에 그어집니다</title>
       <link>https://with-yoon-law.com/blog/truth-defamation-scope</link>
@@ -390,22 +406,6 @@
       <description>휴대전화를 압수당한 뒤 압수목록 확인부터 선별 절차 참여, 자료 범위 다툼, 반환 요구까지 어떤 순서로 진행되는지와 각 구간에서 할 수 있는 일을 정리했습니다.</description>
       <category>법률칼럼</category>
       <pubDate>Sun, 08 Nov 2026 15:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>기소유예, 유죄가 되면 함께 정해지는 처분에서 갈립니다</title>
-      <link>https://with-yoon-law.com/blog/sex-crime-side-measures-scope</link>
-      <guid isPermaLink="true">https://with-yoon-law.com/blog/sex-crime-side-measures-scope</guid>
-      <description>성범죄로 유죄가 되면 신상정보 등록과 공개·고지, 취업제한, 이수명령이 함께 정해집니다. 처분별로 어디에서 갈리는지, 수사 단계에서 무엇이 달라지는지 정리했습니다.</description>
-      <category>법률칼럼</category>
-      <pubDate>Sun, 08 Nov 2026 15:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>디지털포렌식, 해외 SNS 계정은 이렇게 특정됩니다</title>
-      <link>https://with-yoon-law.com/blog/overseas-sns-account-identified</link>
-      <guid isPermaLink="true">https://with-yoon-law.com/blog/overseas-sns-account-identified</guid>
-      <description>해외 서버를 쓰는 SNS 계정이 수사에서 특정되는 경로를 단계별로 정리했습니다. 계정 기록, 단말 분석, 결제·접속 흔적이 어디에서 이어지는지 확인하십시오.</description>
-      <category>법률칼럼</category>
-      <pubDate>Thu, 05 Nov 2026 15:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
