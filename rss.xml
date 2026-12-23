@@ -5,8 +5,24 @@
     <link>https://with-yoon-law.com/board?type=law</link>
     <description>법률사무소 위드윤의 형사·성범죄 법률칼럼과 성공사례입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 22:36:20 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 20:28:03 GMT</lastBuildDate>
     <atom:link href="https://with-yoon-law.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>비접촉교통사고, 닿지 않았어도 책임은 인과관계에서 정해집니다</title>
+      <link>https://with-yoon-law.com/blog/non-contact-traffic-accident</link>
+      <guid isPermaLink="true">https://with-yoon-law.com/blog/non-contact-traffic-accident</guid>
+      <description>차끼리 닿지 않았는데도 형사 조사와 보험 처리가 시작되는 비접촉교통사고. 책임이 생기는 조건, 현장을 떠났을 때의 문제, 운전자와 피해자가 각각 모아 둘 자료를 정리했습니다.</description>
+      <category>법률칼럼</category>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>교통사고처리특례법, 공소를 막는 두 장치는 멈추는 자리가 서로 다릅니다</title>
+      <link>https://with-yoon-law.com/blog/traffic-special-act-twelve</link>
+      <guid isPermaLink="true">https://with-yoon-law.com/blog/traffic-special-act-twelve</guid>
+      <description>교통사고처리특례법은 합의와 종합보험이라는 두 장치로 공소를 막습니다. 두 장치가 각각 어디서 멈추는지, 12대 중과실·중상해·보험 면책이 어떻게 다르게 작동하는지 정리했습니다.</description>
+      <category>법률칼럼</category>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>위험운전치상, 일반 교통사고 치상과 죄명이 갈리는 지점</title>
       <link>https://with-yoon-law.com/blog/dangerous-driving-injury-line</link>
@@ -390,22 +406,6 @@
       <description>서울에서 형사사건을 맡길 때 실제로 비교해야 하는 기준을 정리했습니다. 관할과 출석 동선, 수임 범위의 경계, 견적서 항목, 연락 창구까지 상담 자리에서 확인할 순서대로 짚었습니다.</description>
       <category>법률칼럼</category>
       <pubDate>Thu, 12 Nov 2026 15:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>이혼 소송 중 배우자의 스토킹 고소 — 혐의없음 불기소 성공사례</title>
-      <link>https://with-yoon-law.com/blog/spouse-stalking-no-charge-case</link>
-      <guid isPermaLink="true">https://with-yoon-law.com/blog/spouse-stalking-no-charge-case</guid>
-      <description>집을 나간 배우자가 이혼 소장을 보내오자 몇 차례 연락하고 처가를 찾아간 일이 스토킹으로 고소된 사건. 이별 과정의 연락이 모두 범죄가 되지는 않는다는 점을 수사 단계에서 다퉈 약 한 달 만에 혐의없음을 받은 실제 사례입니다.</description>
-      <category>성공사례</category>
-      <pubDate>Thu, 12 Nov 2026 15:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>강동구변호사, 조사는 강동에서 받고 재판은 동부에서 받습니다</title>
-      <link>https://with-yoon-law.com/blog/gangdong-gu-lawyer-guide</link>
-      <guid isPermaLink="true">https://with-yoon-law.com/blog/gangdong-gu-lawyer-guide</guid>
-      <description>강동구에서 생긴 사건은 어느 경찰서에서 조사하고 어느 법원에서 재판하는지부터 갈립니다. 관할이 이어지는 순서와 상담 전에 확인할 것을 정리했습니다.</description>
-      <category>법률칼럼</category>
-      <pubDate>Wed, 11 Nov 2026 15:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
