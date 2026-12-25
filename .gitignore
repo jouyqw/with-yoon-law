@@ -5,3 +5,6 @@ refill.log
 convert-cases.log
 images/cards/_sample.jpg
 images/_portrait-test.jpg
+
+# 배정표 잔여(중앙 감시가 읽는 로컬 기록) — 저장소에 올리지 않는다
+.bank-left

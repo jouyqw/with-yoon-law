@@ -47,6 +47,36 @@ const CLAUDE = [
  * hub 가 있으면 분야 안내 페이지로 연결된다(practice 아래 실제 존재하는 것만).
  */
 const TOPICS = [
+  /* 2026-12-25 배정표가 0개였다. 대기 12편(12/31)이 끝나면 발행이 끊긴다.
+   *
+   * 네이버 광고 API 가 403(Invalid API-KEY) 이라 이번엔 검색량을 못 쟀다.
+   * 그래서 괄호에 회수를 적지 않았다 — 키가 풀리면 순서를 다시 깔아야 한다.
+   * 보충은 이 배열을 앞에서부터 꺼내 쓴다. 연말이라 음주·교통을 맨 앞에 뒀다.
+   * 발행 245편 중 음주는 4편뿐이고 숙취운전·동승자·주차장은 0편이었다.
+   */
+  { slug: 'dui-next-morning-hangover', topic: '다음 날 아침 숙취운전, 분해 시간과 수치가 남는 이유', category: '형사', hub: 'dui' },
+  { slug: 'dui-passenger-aiding', topic: '음주운전 동승자가 받는 방조 혐의의 범위', category: '형사', hub: 'dui' },
+  { slug: 'dui-parking-lot-road', topic: '주차장·아파트 단지에서도 음주운전이 되는 자리', category: '형사', hub: 'dui' },
+  { slug: 'dui-vehicle-confiscation', topic: '상습 음주운전에서 차량을 몰수하는 기준', category: '형사', hub: 'dui' },
+  { slug: 'dui-breath-vs-blood', topic: '호흡 측정과 채혈 측정이 다를 때 어느 쪽을 쓰나', category: '형사', hub: 'dui' },
+  { slug: 'traffic-hit-and-run-standard', topic: '뺑소니로 보는 기준 — 구호조치를 안 한 것으로 읽히는 행동', category: '형사', hub: 'criminal' },
+  { slug: 'traffic-crosswalk-accident', topic: '횡단보도 사고에서 신호와 과실이 갈리는 지점', category: '형사', hub: 'criminal' },
+  { slug: 'traffic-scooter-accident', topic: '전동킥보드 사고, 차로 보는 범위와 보험 공백', category: '형사', hub: 'criminal' },
+  { slug: 'traffic-criminal-settlement-order', topic: '교통사고에서 형사합의와 보험합의를 따로 보는 이유', category: '형사', hub: 'criminal' },
+  { slug: 'insurance-fraud-exaggeration', topic: '보험사기로 넘어가는 선 — 과장 청구와 허위 청구', category: '형사', hub: 'criminal' },
+  /* 아래는 분야 자체가 비어 있던 쪽이다(산재 0편·상속 1편). */
+  { slug: 'industrial-accident-procedure', topic: '산재 신청을 회사가 안 해 줄 때 직접 하는 순서', category: '민사', hub: null },
+  { slug: 'disability-grade-appeal', topic: '장해등급이 낮게 나왔을 때 다투는 길', category: '민사', hub: null },
+  { slug: 'commute-accident-scope', topic: '출퇴근 재해, 경로를 벗어나면 달라지는 판단', category: '민사', hub: null },
+  { slug: 'unfair-dismissal-period', topic: '부당해고 구제신청 3개월 기한과 준비할 자료', category: '민사', hub: null },
+  { slug: 'severance-pay-average-wage', topic: '퇴직금 평균임금에 들어가는 항목과 빠지는 항목', category: '민사', hub: null },
+  { slug: 'inheritance-limited-acceptance', topic: '상속포기와 한정승인, 3개월 안에 갈라야 하는 이유', category: '민사', hub: null },
+  { slug: 'legal-reserve-claim-period', topic: '유류분 청구의 기간과 계산에 넣는 재산', category: '민사', hub: null },
+  { slug: 'special-assault-dangerous-object', topic: '특수폭행에서 위험한 물건으로 보는 범위', category: '형사', hub: 'criminal' },
+  { slug: 'drug-first-offense-treatment', topic: '마약 초범, 치료와 교육이 양형에 닿는 지점', category: '형사', hub: 'criminal' },
+  { slug: 'obstruction-business-line', topic: '업무방해와 정당한 항의를 가르는 선', category: '형사', hub: 'criminal' },
+  { slug: 'true-statement-defamation', topic: '사실적시 명예훼손 — 사실이어도 처벌되는 이유', category: '형사', hub: 'criminal' },
+  { slug: 'debt-nonexistence-suit', topic: '채무부존재확인소송, 먼저 소를 거는 쪽이 되는 경우', category: '민사', hub: null },
   /* 2026-11-17 주제가 바닥나 보충이 "배정할 주제가 남지 않았습니다" 로 멈췄다.
    * 대기 3편이라 이틀 뒤면 발행이 끊길 상황이었다.
    *
@@ -443,6 +473,12 @@ const known = new Set([...posts, ...queue].map((x) => x.slug));
 if (fs.existsSync(DRAFTS)) fs.readdirSync(DRAFTS).filter((f) => f.endsWith('.json'))
   .forEach((f) => known.add(f.replace(/\.json$/, '')));
 
+const BANK_LEFT = TOPICS.filter((t) => !known.has(t.slug)).length;
+// 2026-12-25 중앙 감시(publish-watch)가 읽는 숫자. 20개 밑이면 알린다.
+try {
+  fs.writeFileSync(path.join(ROOT, '.bank-left'),
+    JSON.stringify({ left: BANK_LEFT, at: new Date().toISOString() }) + '\n');
+} catch { }
 const pool = TOPICS.filter((t) => !known.has(t.slug)).slice(0, need);
 if (!pool.length) fail('배정할 주제가 남지 않았습니다', 'TOPICS 목록을 늘려야 합니다.');
 if (pool.length < need) log(`※ 주제 풀이 부족해 ${pool.length}건만 배정했습니다`);
