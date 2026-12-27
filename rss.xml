@@ -5,8 +5,24 @@
     <link>https://with-yoon-law.com/board?type=law</link>
     <description>법률사무소 위드윤의 형사·성범죄 법률칼럼과 성공사례입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sat, 26 Dec 2026 21:11:47 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 19:27:42 GMT</lastBuildDate>
     <atom:link href="https://with-yoon-law.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>명예훼손, 인터넷 글이 처벌 대상으로 넘어가는 지점은 따로 있습니다</title>
+      <link>https://with-yoon-law.com/blog/defamation-online-post</link>
+      <guid isPermaLink="true">https://with-yoon-law.com/blog/defamation-online-post</guid>
+      <description>후기·폭로글·댓글이 명예훼손으로 가는지는 사실 적시, 피해자 특정, 비방 목적, 허위 여부에서 갈립니다. 정보통신망법이 적용되는 경우와 글을 지운 뒤의 문제까지 정리했습니다.</description>
+      <category>법률칼럼</category>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>모욕죄성립요건, 같은 말이라도 죄가 되는 자리와 안 되는 자리가 있습니다</title>
+      <link>https://with-yoon-law.com/blog/insult-crime-requirements</link>
+      <guid isPermaLink="true">https://with-yoon-law.com/blog/insult-crime-requirements</guid>
+      <description>모욕죄는 말의 수위만으로 정해지지 않습니다. 공연성·특정성·모욕적 표현 세 요건이 모두 맞아야 성립하며, 어떤 말이 죄가 되고 어떤 말이 빠지는지 예시로 정리했습니다.</description>
+      <category>법률칼럼</category>
+      <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>음주운전사고, 사람이 다쳤다면 형사·면허·보험이 각자 따로 움직입니다</title>
       <link>https://with-yoon-law.com/blog/dui-accident-injury-process</link>
@@ -390,22 +406,6 @@
       <description>동작구에서 접수된 형사사건은 동작경찰서에서 조사하고, 검찰과 법원은 서울중앙 쪽으로 이어집니다. 관할이 정해지는 기준과 서초동까지 오는 흐름을 정리했습니다.</description>
       <category>법률칼럼</category>
       <pubDate>Sun, 15 Nov 2026 15:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>용산변호사, 상담 준비는 사건이 어느 단계인지에 따라 달라집니다</title>
-      <link>https://with-yoon-law.com/blog/yongsan-lawyer-guide</link>
-      <guid isPermaLink="true">https://with-yoon-law.com/blog/yongsan-lawyer-guide</guid>
-      <description>용산구에서 생긴 형사사건의 상담을 앞두고 있다면, 사건이 경찰·검찰·법원 중 어느 단계에 있는지부터 가려야 합니다. 단계별로 챙길 자료와 물어볼 것을 정리했습니다.</description>
-      <category>법률칼럼</category>
-      <pubDate>Sun, 15 Nov 2026 15:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>계좌이체 내역이 제출된 성매매 사건 — 기소유예 성공사례</title>
-      <link>https://with-yoon-law.com/blog/prostitution-deferred-prosecution-case</link>
-      <guid isPermaLink="true">https://with-yoon-law.com/blog/prostitution-deferred-prosecution-case</guid>
-      <description>상대가 먼저 적발되며 송금 기록이 그대로 수사기관에 넘어간 사건. 다툴 수 없는 부분을 인정하고 반성과 재범 방지를 자료로 보여 교육프로그램 이수조건부 기소유예를 받은 실제 사례입니다.</description>
-      <category>성공사례</category>
-      <pubDate>Thu, 12 Nov 2026 15:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
