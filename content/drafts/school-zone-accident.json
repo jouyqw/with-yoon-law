@@ -258,16 +258,16 @@
   },
   "related": [
     {
-      "href": "/blog/parking-hit-and-run",
-      "label": "주차뺑소니처벌 — 긁고 그냥 갔다면 성립하는가"
+      "href": "/blog/reckless-driving-repeat",
+      "label": "난폭운전 — 위반 하나가 아니라 이어진 흐름을 봅니다"
     },
     {
-      "href": "/blog/traffic-settlement-amount",
-      "label": "교통사고합의금 산정 — 총액이 아니라 항목으로 따져야 합니다"
+      "href": "/blog/unlicensed-driving-guide",
+      "label": "무면허운전 — 면허가 없다는 사실을 알았는지부터 따집니다"
     },
     {
-      "href": "/blog/dui-punishment-by-level",
-      "label": "음주운전처벌 수치 0.03·0.08·0.2 — 구간이 바뀌면 무엇이 달라지는가"
+      "href": "/blog/dui-refusal-measurement",
+      "label": "음주측정거부 — 불지 않은 것과 불지 못한 것은 다릅니다"
     }
   ]
 }

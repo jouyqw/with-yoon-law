@@ -28,6 +28,8 @@ const ROOT = path.resolve(HERE, '..', '..');
 const DRAFTS = path.join(ROOT, 'content', 'drafts');
 const BLOG = path.join(ROOT, 'blog');
 const APPLY = process.argv.includes('--apply');
+// 고르는 방식을 바꾼 날에는 이미 채워진 글도 다시 깔아야 한다.
+const REDO = process.argv.includes('--redo');
 const WANT = 3;   // 글마다 붙일 관련 글 수
 
 // 분야 안내 페이지. practice 아래 실제로 있는 것만 쓴다.
@@ -55,9 +57,23 @@ for (const item of drafts) {
   const already = Array.isArray(d.related) ? d.related.length : 0;
   const cat = d.category || '';
 
+  /* 2026-12-28 고쳤다. 전에는 후보 목록(최신순) 앞에서부터 집었는데,
+   * 그러면 한 분야의 글 전부가 **같은 최신 몇 편**만 가리킨다.
+   * 받는 글이 안 생겨서 들어오는 링크가 1~2개뿐인 장이 286장 중 152장(53%)이었고,
+   * 구글 URL 검사에서는 200편 표본 중 색인된 것이 3편뿐이었다.
+   * 링크가 촘촘한 울산은 같은 기간 노출 3,050회, 여기는 73회였다.
+   *
+   * 그래서 앞에서 집지 않고 **제 뒤에 오는 글**부터 고리처럼 돌려 집는다.
+   * 그러면 모든 글이 고르게 받는다. */
+  const ring = (list) => {
+    const at = list.findIndex((p) => p.slug === item.slug);
+    if (at < 0) return list;
+    return [...list.slice(at + 1), ...list.slice(0, at)];
+  };
+
   const pick = [];
   const seen = new Set([item.slug]);
-  for (const src of [pool.filter((p) => p.d.category === cat), pool]) {
+  for (const src of [ring(pool.filter((p) => p.d.category === cat)), ring(pool)]) {
     for (const p of src) {
       if (pick.length >= WANT) break;
       if (seen.has(p.slug)) continue;
@@ -68,7 +84,7 @@ for (const item of drafts) {
   }
 
   const hub = d.hub || HUBS[cat] || null;
-  if (already >= WANT && d.hub) continue;
+  if (!REDO && already >= WANT && d.hub) continue;
   if (!pick.length && !hub) continue;
 
   console.log(`${item.slug}  관련 ${already} → ${pick.length}${hub ? ' + 분야안내' : ''}`);

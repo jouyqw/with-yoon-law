@@ -303,16 +303,16 @@
   },
   "related": [
     {
-      "href": "/blog/payment-order-application",
-      "label": "지급명령신청, 청구취지와 송달 두 곳에서 갈립니다"
+      "href": "/blog/provisional-attachment",
+      "label": "가압류 보전의 필요성 — 받을 돈이 있다는 것만으로는 부족합니다"
     },
     {
-      "href": "/blog/reserved-portion-claim-suit",
-      "label": "유류분청구소송 순서 — 내용증명부터 집행까지 거치는 단계"
+      "href": "/blog/eviction-lawsuit-guide",
+      "label": "명도소송 — 판결을 받기 전에 점유부터 묶어 두어야 합니다"
     },
     {
-      "href": "/blog/debt-collection-limits",
-      "label": "채권추심 — 받을 권리가 있어도 넘어서는 안 되는 선이 있습니다"
+      "href": "/blog/payment-order-objection",
+      "label": "지급명령을 받았다면 2주 — 이의를 내는 순간 사건은 소송이 됩니다"
     }
   ]
 }

@@ -272,16 +272,16 @@
   },
   "related": [
     {
-      "href": "/blog/payment-order-application",
-      "label": "지급명령신청, 청구취지와 송달 두 곳에서 갈립니다"
-    },
-    {
-      "href": "/blog/reserved-portion-claim-suit",
-      "label": "유류분청구소송 순서 — 내용증명부터 집행까지 거치는 단계"
-    },
-    {
       "href": "/blog/small-claims-procedure",
       "label": "소액사건 심판 — 기일이 한 번뿐이라는 전제로 준비해야 합니다"
+    },
+    {
+      "href": "/blog/defect-repair-claim",
+      "label": "하자보수 청구 — 하자가 남아 있어도 기간이 지나면 다툴 수 없습니다"
+    },
+    {
+      "href": "/blog/nominal-trust-property",
+      "label": "명의신탁 부동산 — 등기가 무효라도 되찾는 길은 유형마다 다릅니다"
     }
   ]
 }

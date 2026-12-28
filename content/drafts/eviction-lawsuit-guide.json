@@ -255,16 +255,16 @@
   },
   "related": [
     {
-      "href": "/blog/payment-order-application",
-      "label": "지급명령신청, 청구취지와 송달 두 곳에서 갈립니다"
+      "href": "/blog/payment-order-objection",
+      "label": "지급명령을 받았다면 2주 — 이의를 내는 순간 사건은 소송이 됩니다"
     },
     {
-      "href": "/blog/reserved-portion-claim-suit",
-      "label": "유류분청구소송 순서 — 내용증명부터 집행까지 거치는 단계"
+      "href": "/blog/unfair-dismissal-standard",
+      "label": "부당해고기준, 정당한 이유는 사유·절차·양정 세 곳에서 따집니다"
     },
     {
-      "href": "/blog/debt-collection-limits",
-      "label": "채권추심 — 받을 권리가 있어도 넘어서는 안 되는 선이 있습니다"
+      "href": "/blog/industrial-accident-leave-pay",
+      "label": "산재휴업급여, 쉬는 날마다 나오는 돈은 어떻게 계산되고 언제 끊기는가"
     }
   ]
 }

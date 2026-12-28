@@ -286,16 +286,16 @@
   },
   "related": [
     {
-      "href": "/blog/payment-order-application",
-      "label": "지급명령신청, 청구취지와 송달 두 곳에서 갈립니다"
+      "href": "/blog/lease-deposit-return",
+      "label": "임대차보증금 반환 — 대항력은 짐을 빼는 순간 사라질 수 있습니다"
     },
     {
-      "href": "/blog/reserved-portion-claim-suit",
-      "label": "유류분청구소송 순서 — 내용증명부터 집행까지 거치는 단계"
+      "href": "/blog/construction-payment-claim",
+      "label": "공사가 중간에 멈췄을 때 — 기성고는 '얼마나 했느냐'로 정해지지 않습니다"
     },
     {
-      "href": "/blog/debt-collection-limits",
-      "label": "채권추심 — 받을 권리가 있어도 넘어서는 안 되는 선이 있습니다"
+      "href": "/blog/goods-payment-claim",
+      "label": "물품대금 청구 — 금액보다 '어느 거래에서 생긴 돈인지'가 먼저입니다"
     }
   ]
 }

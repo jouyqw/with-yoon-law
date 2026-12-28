@@ -304,16 +304,16 @@
   },
   "related": [
     {
-      "href": "/blog/affair-lawsuit-damages",
-      "label": "상간녀소송 위자료 — 어느 요소에서 금액이 갈리는가"
-    },
-    {
       "href": "/blog/de-facto-marriage-division",
       "label": "사실혼재산분할의 범위 — 어디까지 들어오고 어디서 끊기는가"
     },
     {
       "href": "/blog/divorce-at-fault-spouse",
       "label": "유책배우자도 이혼을 청구할 수 있나 — 막히는 자리와 열리는 자리"
+    },
+    {
+      "href": "/blog/divorce-documents-list",
+      "label": "이혼서류, 어디서 무엇부터 — 발급처별 목록과 준비 순서"
     }
   ]
 }

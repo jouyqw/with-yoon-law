@@ -236,16 +236,16 @@
   },
   "related": [
     {
-      "href": "/blog/molestation-punishment-standard",
-      "label": "성추행처벌, 벌금과 실형 사이를 가르는 다섯 자리"
-    },
-    {
       "href": "/blog/sex-offender-registration",
       "label": "신상정보 등록과 공개 — 같은 말처럼 쓰이지만 다른 절차입니다"
     },
     {
       "href": "/blog/sexual-purpose-intrusion",
       "label": "성적 목적 다중이용장소 침입 — 장소보다 목적에서 다툼이 생깁니다"
+    },
+    {
+      "href": "/blog/quasi-rape-consent-issue",
+      "label": "유사강간 혐의 — 행위의 범위와 동의 여부, 두 곳에서 갈립니다"
     }
   ]
 }
