@@ -5,8 +5,24 @@
     <link>https://with-yoon-law.com/board?type=law</link>
     <description>법률사무소 위드윤의 형사·성범죄 법률칼럼과 성공사례입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 05:43:07 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:05:20 GMT</lastBuildDate>
     <atom:link href="https://with-yoon-law.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>상속포기, 마감일 전에 할 일과 마감일이 지난 뒤에 남는 길</title>
+      <link>https://with-yoon-law.com/blog/inheritance-renounce-deadline</link>
+      <guid isPermaLink="true">https://with-yoon-law.com/blog/inheritance-renounce-deadline</guid>
+      <description>상속포기는 상속이 시작된 것을 안 날부터 3개월 안에 신고해야 합니다. 마감 전에 확인할 것, 기간 연장 청구, 기한을 넘긴 뒤 남는 특별한정승인까지 순서대로 정리했습니다.</description>
+      <category>법률칼럼</category>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>한정승인, 상속포기와 갈리는 기준은 빚의 크기보다 다음 순위 가족입니다</title>
+      <link>https://with-yoon-law.com/blog/qualified-acceptance-choice</link>
+      <guid isPermaLink="true">https://with-yoon-law.com/blog/qualified-acceptance-choice</guid>
+      <description>한정승인과 상속포기는 둘 다 고인의 빚을 떠안지 않는 방법이지만 효과와 이후 절차가 다릅니다. 어느 쪽을 고를지 가르는 기준과 한정승인 뒤에 남는 일을 정리했습니다.</description>
+      <category>법률칼럼</category>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>명예훼손, 인터넷 글이 처벌 대상으로 넘어가는 지점은 따로 있습니다</title>
       <link>https://with-yoon-law.com/blog/defamation-online-post</link>
@@ -390,22 +406,6 @@
       <description>학교폭력 신고 사실을 전해 들은 첫날, 신고 경로와 분리 조치를 확인하고 확인서 작성과 연락 문제를 어떻게 다뤄야 하는지 순서대로 정리했습니다.</description>
       <category>법률칼럼</category>
       <pubDate>Tue, 17 Nov 2026 15:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>과천변호사, 과천 사건은 서울이 아니라 안양으로 갑니다</title>
-      <link>https://with-yoon-law.com/blog/gwacheon-lawyer-guide</link>
-      <guid isPermaLink="true">https://with-yoon-law.com/blog/gwacheon-lawyer-guide</guid>
-      <description>과천에서 생긴 사건은 과천경찰서에서 조사하지만 검찰과 법원은 서울이 아닙니다. 안양지청과 안양지원으로 이어지는 관할의 순서와 상담 전에 확인할 것을 정리했습니다.</description>
-      <category>법률칼럼</category>
-      <pubDate>Mon, 16 Nov 2026 15:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>동작구변호사, 동작구 사건의 1심은 서초동 법원에서 열립니다</title>
-      <link>https://with-yoon-law.com/blog/dongjak-gu-lawyer-guide</link>
-      <guid isPermaLink="true">https://with-yoon-law.com/blog/dongjak-gu-lawyer-guide</guid>
-      <description>동작구에서 접수된 형사사건은 동작경찰서에서 조사하고, 검찰과 법원은 서울중앙 쪽으로 이어집니다. 관할이 정해지는 기준과 서초동까지 오는 흐름을 정리했습니다.</description>
-      <category>법률칼럼</category>
-      <pubDate>Sun, 15 Nov 2026 15:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
