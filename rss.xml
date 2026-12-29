@@ -5,8 +5,24 @@
     <link>https://with-yoon-law.com/board?type=law</link>
     <description>법률사무소 위드윤의 형사·성범죄 법률칼럼과 성공사례입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 01:20:54 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:45:13 GMT</lastBuildDate>
     <atom:link href="https://with-yoon-law.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>유류분청구소송, 누구를 상대로 무엇을 돌려달라고 하는가</title>
+      <link>https://with-yoon-law.com/blog/forced-share-claim-suit</link>
+      <guid isPermaLink="true">https://with-yoon-law.com/blog/forced-share-claim-suit</guid>
+      <description>유류분청구소송에서 피고를 누구로 정하는지, 부동산을 그대로 돌려받는지 돈으로 받는지, 1년과 10년 기한은 어디서부터 세는지를 차례로 정리했습니다.</description>
+      <category>법률칼럼</category>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>사기 기준, 빌린 날의 사정으로 판단합니다</title>
+      <link>https://with-yoon-law.com/blog/fraud-intent-standard</link>
+      <guid isPermaLink="true">https://with-yoon-law.com/blog/fraud-intent-standard</guid>
+      <description>빌린 돈을 갚지 못한 사건이 사기로 넘어가는 기준을 정리했습니다. 수사기관이 돈을 빌린 날의 재산 상태, 용도 설명, 변제 과정을 어떻게 살피는지 순서대로 설명합니다.</description>
+      <category>법률칼럼</category>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>상속포기, 마감일 전에 할 일과 마감일이 지난 뒤에 남는 길</title>
       <link>https://with-yoon-law.com/blog/inheritance-renounce-deadline</link>
@@ -390,22 +406,6 @@
       <description>학교폭력심의위원회가 정하는 1호부터 9호까지의 조치가 학교생활기록부에 어떻게 적히고 언제 지워지는지, 조건부 기재유보와 보존기간을 번호별로 정리했습니다.</description>
       <category>법률칼럼</category>
       <pubDate>Wed, 18 Nov 2026 15:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>학폭위절차, 신고부터 처분까지 날짜가 정해져 있습니다</title>
-      <link>https://with-yoon-law.com/blog/school-violence-committee-procedure</link>
-      <guid isPermaLink="true">https://with-yoon-law.com/blog/school-violence-committee-procedure</guid>
-      <description>학교폭력 사안이 접수된 뒤 사안조사·자체해결·심의위원회 개최·조치 결정·불복까지 각 단계에 정해진 기한을 날짜 순서로 정리했습니다.</description>
-      <category>법률칼럼</category>
-      <pubDate>Tue, 17 Nov 2026 15:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>학폭신고, 연락을 받은 날 무엇부터 확인해야 합니까</title>
-      <link>https://with-yoon-law.com/blog/school-violence-report-first-day</link>
-      <guid isPermaLink="true">https://with-yoon-law.com/blog/school-violence-report-first-day</guid>
-      <description>학교폭력 신고 사실을 전해 들은 첫날, 신고 경로와 분리 조치를 확인하고 확인서 작성과 연락 문제를 어떻게 다뤄야 하는지 순서대로 정리했습니다.</description>
-      <category>법률칼럼</category>
-      <pubDate>Tue, 17 Nov 2026 15:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
